@@ -1,0 +1,25 @@
+======================================================
+           E-TICKET PEMESANAN TRAVEL & BUS            
+======================================================
+Kode Booking     : TRV-2026-2F00E6
+Status Tiket     : AKTIF
+Status Bayar     : LUNAS
+------------------------------------------------------
+Nama Penumpang   : Budi Santoso
+ID Jadwal        : SCH-002
+Armada           : Hiace Premio VIP
+Rute Perjalanan  : Banda Aceh -> Lhokseumawe
+Tanggal Berangkat: 2026-12-20
+Jam Berangkat    : 09:00 WIB
+Nomor Kursi      : 03 (1 tiket)
+------------------------------------------------------
+Harga Satuan     : Rp150.000
+Subtotal         : Rp150.000
+Kode Promo       : -
+Diskon           : -Rp0
+Total Dibayar    : Rp150.000
+Metode Bayar     : E-Wallet
+Waktu Pemesanan  : 2026-12-06 20:55:42
+======================================================
+   Harap tunjukkan E-Ticket ini saat keberangkatan.   
+======================================================

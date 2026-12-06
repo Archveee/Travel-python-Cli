@@ -1,0 +1,57 @@
+{
+    "bookings": [
+        {
+            "booking_code": "TRV-2026-45C322",
+            "user_id": "USR-003",
+            "schedule_id": "SCH-001",
+            "vehicle_name": "Sempati Star Nonstop",
+            "customer_name": "Budi Santoso",
+            "route_snapshot": {
+                "origin": "Banda Aceh",
+                "destination": "Medan"
+            },
+            "departure_snapshot": "2026-12-20T20:00:00",
+            "seat_numbers": [
+                "01",
+                "02"
+            ],
+            "quantity": 2,
+            "ticket_price": 350000,
+            "subtotal": 700000,
+            "promo_code": "HEMAT10",
+            "discount_amount": 50000,
+            "total_amount": 650000,
+            "payment_method": "Transfer Bank",
+            "payment_status": "Lunas",
+            "booking_status": "Aktif",
+            "booked_at": "2026-12-06T20:55:42",
+            "cancelled_at": null
+        },
+        {
+            "booking_code": "TRV-2026-2F00E6",
+            "user_id": "USR-003",
+            "schedule_id": "SCH-002",
+            "vehicle_name": "Hiace Premio VIP",
+            "customer_name": "Budi Santoso",
+            "route_snapshot": {
+                "origin": "Banda Aceh",
+                "destination": "Lhokseumawe"
+            },
+            "departure_snapshot": "2026-12-20T09:00:00",
+            "seat_numbers": [
+                "03"
+            ],
+            "quantity": 1,
+            "ticket_price": 150000,
+            "subtotal": 150000,
+            "promo_code": null,
+            "discount_amount": 0,
+            "total_amount": 150000,
+            "payment_method": "E-Wallet",
+            "payment_status": "Lunas",
+            "booking_status": "Aktif",
+            "booked_at": "2026-12-06T20:55:42",
+            "cancelled_at": null
+        }
+    ]
+}

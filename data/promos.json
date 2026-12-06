@@ -1,0 +1,24 @@
+{
+    "promos": [
+        {
+            "promo_code": "HEMAT10",
+            "description": "Diskon 10% (Maks. Rp50.000)",
+            "discount_type": "percentage",
+            "discount_value": 10,
+            "max_discount": 50000,
+            "minimum_purchase": 100000,
+            "is_active": true,
+            "valid_until": "2026-12-31"
+        },
+        {
+            "promo_code": "TRAVEL20",
+            "description": "Potongan Langsung Rp20.000",
+            "discount_type": "fixed",
+            "discount_value": 20000,
+            "max_discount": null,
+            "minimum_purchase": 150000,
+            "is_active": true,
+            "valid_until": "2026-12-31"
+        }
+    ]
+}

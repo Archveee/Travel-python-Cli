@@ -1,0 +1,25 @@
+======================================================
+           E-TICKET PEMESANAN TRAVEL & BUS            
+======================================================
+Kode Booking     : TRV-2026-45C322
+Status Tiket     : AKTIF
+Status Bayar     : LUNAS
+------------------------------------------------------
+Nama Penumpang   : Budi Santoso
+ID Jadwal        : SCH-001
+Armada           : Sempati Star Nonstop
+Rute Perjalanan  : Banda Aceh -> Medan
+Tanggal Berangkat: 2026-12-20
+Jam Berangkat    : 20:00 WIB
+Nomor Kursi      : 01, 02 (2 tiket)
+------------------------------------------------------
+Harga Satuan     : Rp350.000
+Subtotal         : Rp700.000
+Kode Promo       : HEMAT10
+Diskon           : -Rp50.000
+Total Dibayar    : Rp650.000
+Metode Bayar     : Transfer Bank
+Waktu Pemesanan  : 2026-12-06 20:55:42
+======================================================
+   Harap tunjukkan E-Ticket ini saat keberangkatan.   
+======================================================

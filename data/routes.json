@@ -1,0 +1,28 @@
+{
+    "routes": [
+        {
+            "route_id": "RTE-001",
+            "origin": "Banda Aceh",
+            "destination": "Medan",
+            "distance_km": 600,
+            "estimated_duration": "12 Jam",
+            "status": "Aktif"
+        },
+        {
+            "route_id": "RTE-002",
+            "origin": "Banda Aceh",
+            "destination": "Lhokseumawe",
+            "distance_km": 275,
+            "estimated_duration": "5 Jam",
+            "status": "Aktif"
+        },
+        {
+            "route_id": "RTE-003",
+            "origin": "Banda Aceh",
+            "destination": "Meulaboh",
+            "distance_km": 245,
+            "estimated_duration": "5 Jam",
+            "status": "Aktif"
+        }
+    ]
+}

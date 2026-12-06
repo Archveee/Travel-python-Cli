@@ -1,0 +1,43 @@
+{
+    "schedules": [
+        {
+            "schedule_id": "SCH-001",
+            "route_id": "RTE-001",
+            "vehicle_name": "Sempati Star Nonstop",
+            "vehicle_type": "Bus",
+            "departure_at": "2026-12-20T20:00:00",
+            "arrival_estimate": "08:00 WIB",
+            "ticket_price": 350000,
+            "capacity": 24,
+            "status": "Aktif",
+            "created_at": "2026-12-06T20:55:42",
+            "updated_at": "2026-12-06T20:55:42"
+        },
+        {
+            "schedule_id": "SCH-002",
+            "route_id": "RTE-002",
+            "vehicle_name": "Hiace Premio VIP",
+            "vehicle_type": "Travel",
+            "departure_at": "2026-12-20T09:00:00",
+            "arrival_estimate": "14:00 WIB",
+            "ticket_price": 150000,
+            "capacity": 12,
+            "status": "Aktif",
+            "created_at": "2026-12-06T20:55:42",
+            "updated_at": "2026-12-06T20:55:42"
+        },
+        {
+            "schedule_id": "SCH-003",
+            "route_id": "RTE-003",
+            "vehicle_name": "Innova Reborn Exec",
+            "vehicle_type": "Travel",
+            "departure_at": "2026-12-21T10:30:00",
+            "arrival_estimate": "15:30 WIB",
+            "ticket_price": 140000,
+            "capacity": 8,
+            "status": "Aktif",
+            "created_at": "2026-12-06T20:55:42",
+            "updated_at": "2026-12-06T20:55:42"
+        }
+    ]
+}
